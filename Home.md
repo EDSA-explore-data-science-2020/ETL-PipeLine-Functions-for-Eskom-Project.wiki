@@ -1,10 +1,10 @@
-# Eskom-Analyse-Functions- wiki!
+# Welcome to Eskom-Analyse-Functions!
 ![alt Main]([https://32x2k9kd3dv2jywu6ms1cx64-wpengine.netdna-ssl.com/wp-content/uploads/elementor/thumbs/Splunk-and-Docker-Theme-odvg8xgt2nglvm816u0d5ilpbxt56niajaqdxtrzis.jpg](https://32x2k9kd3dv2jywu6ms1cx64-wpengine.netdna-ssl.com/wp-content/uploads/elementor/thumbs/Splunk-and-Docker-Theme-odvg8xgt2nglvm816u0d5ilpbxt56niajaqdxtrzis.jpg))
 
 ## Analyse : Predict
-Functions are important in reducing the replication of code as well as giving the user the functionality of getting an ouput on varying inputs. The functions you will write all use Eskom data/variables.
+**Functions** are important in reducing the replication of code as well as giving the user the functionality of getting an ouput on varying inputs.
+all the 7 functions We wrote all use **Eskom** data/variables.
 
-For the predict, you will need to write 7 functions.
 ## These functions are as follows:
 
 | FUNCTIONS | INPUTS | OUTPUT |
@@ -17,3 +17,12 @@ For the predict, you will need to write 7 functions.
 |Hashtag & Municipality Remover   |    List:  Datetime |
 |Word Splitter   |    List:  Datetime |
 |Stopwords & Link Remover   |   List:  Datetime |
+---
+## License
+
+ [MIT License ](https://github.com/EDSA-explore-data-science-2020/Eskom-Analyse-Functions-/blob/master/LICENSE)
+ 
+ ## Credits
+
+ -  [EXPLORE DATA SCIENCE ACADEMY](https://explore-datascience.net/)
+ - More here!
