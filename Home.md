@@ -1,5 +1,5 @@
 # Welcome to Eskom-Analyse-Functions!
-![alt Main]([https://32x2k9kd3dv2jywu6ms1cx64-wpengine.netdna-ssl.com/wp-content/uploads/elementor/thumbs/Splunk-and-Docker-Theme-odvg8xgt2nglvm816u0d5ilpbxt56niajaqdxtrzis.jpg](https://32x2k9kd3dv2jywu6ms1cx64-wpengine.netdna-ssl.com/wp-content/uploads/elementor/thumbs/Splunk-and-Docker-Theme-odvg8xgt2nglvm816u0d5ilpbxt56niajaqdxtrzis.jpg))
+![](https://github.com/EDSA-explore-data-science-2020/Eskom-Analyse-Functions-/blob/master/images/Team-Work-Smalll-1024x300.png)
 
 ## Intro
 **Functions** are important in reducing the replication of code as well as giving the user the functionality of getting an ouput on varying inputs.
