@@ -1,4 +1,4 @@
-## Team Members
+## Team Members Profiles
  1.  [Allie Ubisse](https://github.com/AllieUbisse)
 
  2. [Monique Marshall](https://github.com/fossilgenera) 
