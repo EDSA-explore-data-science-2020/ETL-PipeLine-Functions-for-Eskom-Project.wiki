@@ -7,4 +7,4 @@
 
  4. [Kgothatso Mohlala](https://github.com/KgothatsoMohlala)
 
- 5. [Stephane Masamba](https://github.com/)
+ 5. [Stephane Masamba](https://github.com/Stephane-Masamba)
