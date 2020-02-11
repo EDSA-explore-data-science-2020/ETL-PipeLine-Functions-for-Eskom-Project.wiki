@@ -1,4 +1,3 @@
-# Stopwords Function
 ## Overview
 The Stopwords Function removes English stop words from a tweet.
 ## Overview
