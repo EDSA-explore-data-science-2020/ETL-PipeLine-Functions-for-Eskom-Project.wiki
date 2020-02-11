@@ -1,4 +1,3 @@
-# Number of Tweets per Day
 ## Overview
 The Number of Tweets per Day Function calculates the number of tweets that were posted per day.
 ## Specifications
