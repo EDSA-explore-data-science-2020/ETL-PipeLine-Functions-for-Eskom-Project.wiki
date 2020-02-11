@@ -1,4 +1,3 @@
-# Date Parser Function
 ## Overview
 The Date Parser Function takes as input a list of datetime strings and returns only the date in 'yyyy-mm-dd' format.
 ## Specification
