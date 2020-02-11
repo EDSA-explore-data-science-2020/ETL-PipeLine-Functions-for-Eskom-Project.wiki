@@ -1,4 +1,3 @@
-# Municipality & Hashtags Detector
 ## Overview
 The Municipality & Hashtags Detector takes in a pandas dataframe and returns a modified dataframe that includes two new columns that contain information about the municipality and hashtag of the tweet.
 ## Specifications
