@@ -1,4 +1,3 @@
-#  Five Number Summary Dictionary
 ## Overview
 The Five Number Summary Dictionary takes in a list of integers and returns a dictionary of the five number summary.
 ## Specification
