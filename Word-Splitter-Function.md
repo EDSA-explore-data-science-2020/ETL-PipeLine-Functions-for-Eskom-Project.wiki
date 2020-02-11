@@ -1,4 +1,3 @@
-# Word Splitter Function
 ## Overview
 The Word Splitter Function splits the sentences in a dataframe's column into a list of the separate words. The created lists is placed in a column named 'Split Tweets' in the original dataframe. This is also known as tokenization.
 ## Specifications
