@@ -43,6 +43,20 @@ for Jupyter NoteBook users:
 ```python
 pip install git+https://github.com/EDSA-explore-data-science-2020/Eskom-Analyse-Functions-
 ```
+## How To Install Upgraded version
+
+copy the following command(s) and paste to your windows, Mac or linux Terminal:
+```python
+pip install --upgrades git+https://github.com/EDSA-explore-data-science-2020/Eskom-Analyse-Functions-
+```
+for colab users:
+```python
+!pip install --upgrades git+https://github.com/EDSA-explore-data-science-2020/Eskom-Analyse-Functions-
+```
+for Jupyter NoteBook users:
+```python
+pip install --upgrades git+https://github.com/EDSA-explore-data-science-2020/Eskom-Analyse-Functions-
+```
 
 ## How To Use the Package
 import:
